@@ -6,8 +6,6 @@ Semantic segmentation of gastrointestinal polyps from colonoscopy images using a
 
 ![System Architecture](SystemArchitecture.webp)
 
-*Editable diagram source: [`SystemArchitecture.drawio`](SystemArchitecture.drawio)*
-
 ## Dataset
 
 - **Source:** [Kvasir-SEG](https://www.kaggle.com/datasets/abdallahwagih/kvasir-dataset-for-classification-and-segmentation) (downloaded via `kagglehub`)
